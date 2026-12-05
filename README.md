@@ -1,4 +1,4 @@
-# RupeeTrack
+# RUPeeTrack
 
 An Android expense tracker for recording income, expenses and investments in Indian rupees. Built as a personal project with AI assistance and developed through iterative requirements, exploratory testing and feedback.
 
